@@ -1,0 +1,30 @@
+[
+    {
+        "id_buku": 1,
+        "judul": "Algoritma dan Pemrograman",
+        "penulis": "Budi Santoso",
+        "tahun": 2022,
+        "stok": 5
+    },
+    {
+        "id_buku": 2,
+        "judul": "Basis Data",
+        "penulis": "Andi Wijaya",
+        "tahun": 2023,
+        "stok": 7
+    },
+    {
+        "id_buku": 3,
+        "judul": "Jaringan Komputer",
+        "penulis": "Rudi Hartono",
+        "tahun": 2024,
+        "stok": 10
+    },
+    {
+        "id_buku": 4,
+        "judul": "Sistem Operasi",
+        "penulis": "Dian Pratama",
+        "tahun": 2023,
+        "stok": 3
+    }
+]
